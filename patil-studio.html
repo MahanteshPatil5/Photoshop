@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patil Photos Kalloli</title>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#fff8ee;--gold:#ffc14d;--glass:rgba(255,255,255,.1);--line:rgba(255,255,255,.25)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font:400 17px/1.6 Mukta,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 15%,#a8235a,transparent 40%),radial-gradient(circle at 90% 55%,#d9661f,transparent 38%),radial-gradient(circle at 20% 90%,#1d6f6a,transparent 40%),#24102e;background-attachment:fixed}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:22px}
+header{position:sticky;top:10px;z-index:5;margin:10px 4%;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:12px 22px}
+header b{font:22px 'Rozha One',serif}
+nav{display:flex;gap:18px;overflow-x:auto;white-space:nowrap}
+a{color:inherit;text-decoration:none}
+nav a:hover,a:focus-visible{color:var(--gold)}
+section{max-width:1100px;margin:auto;padding:50px 20px}
+h1,h2{font-family:'Rozha One',serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(38px,7vw,76px)}
+h2{font-size:38px;margin-bottom:22px}
+img{width:100%;display:block;object-fit:cover;border-radius:14px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;align-items:center}
+.hero img{height:440px;border-radius:220px 220px 20px 20px;border:6px solid var(--line)}
+.btn{display:inline-block;background:var(--gold);color:#24102e;border:0;border-radius:30px;padding:10px 24px;font:600 17px Mukta,sans-serif;cursor:pointer;margin-top:16px}
+.btn:hover,.btn:focus-visible{color:#24102e;filter:brightness(1.1)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.tabs button{background:var(--glass);color:var(--ink);border:1px solid var(--line);border-radius:30px;padding:6px 18px;font:inherit;cursor:pointer}
+.tabs button.on{background:var(--gold);color:#24102e}
+.shot{height:260px}
+[hidden]{display:none!important}
+.member{text-align:center}
+.member img{width:140px;height:140px;border-radius:50%;margin:0 auto 10px;border:3px solid var(--gold)}
+.member .links{display:flex;justify-content:center;gap:18px;color:var(--gold);margin-top:8px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+input,select,textarea{width:100%;background:var(--glass);border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--ink);font:inherit;color-scheme:dark}
+option{color:#000}
+.wide{grid-column:1/-1}
+footer{text-align:center;padding:30px}
+</style>
+</head>
+<body>
+<header class="glass">
+  <b>Patil Photos Kalloli</b>
+  <nav><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#team">Our team</a><a href="#plan">Plan wedding</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Your wedding, remembered for a lifetime</h1>
+    <p>Photography and films from Kalloli since 2005.</p>
+    <a class="btn" href="#plan">Plan your wedding</a>
+  </div>
+  <img src="https://picsum.photos/seed/bride/700/900" alt="Demo cover photo">
+</section>
+
+<section id="about">
+  <div class="glass"><h2>About us</h2><p>We are a photography and videography studio with one simple mission: to make every customer happy. We listen to what you need, work closely with your family and capture every function with care.</p></div>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="glass"><h3>Photography</h3><p>Weddings, events and photoshoots with custom albums.</p></div>
+    <div class="glass"><h3>Videography</h3><p>Traditional and cinematic wedding films.</p></div>
+    <div class="glass"><h3>Drone</h3><p>Aerial views of your celebration.</p></div>
+    <div class="glass"><h3>LED wall and crane</h3><p>Live coverage that every guest can see.</p></div>
+    <div class="glass"><h3>Frames and lamination</h3><p>Prints made to last, in many sizes.</p></div>
+    <div class="glass"><h3>Printing</h3><p>A3 prints, ID cards and colour copies.</p></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="tabs"><button class="on" data-f="all">All</button><button data-f="wedding">Wedding</button><button data-f="prewedding">Pre-wedding</button><button data-f="events">Events</button></div>
+  <div class="grid">
+    <img class="shot" data-c="wedding" src="https://picsum.photos/seed/wedding1/600/500" alt="Demo wedding photo 1">
+    <img class="shot" data-c="wedding" src="https://picsum.photos/seed/wedding2/600/500" alt="Demo wedding photo 2">
+    <img class="shot" data-c="prewedding" src="https://picsum.photos/seed/prewedding1/600/500" alt="Demo pre-wedding photo 1">
+    <img class="shot" data-c="prewedding" src="https://picsum.photos/seed/prewedding2/600/500" alt="Demo pre-wedding photo 2">
+    <img class="shot" data-c="events" src="https://picsum.photos/seed/event1/600/500" alt="Demo event photo 1">
+    <img class="shot" data-c="events" src="https://picsum.photos/seed/event2/600/500" alt="Demo event photo 2">
+  </div>
+</section>
+
+<section id="team">
+  <h2>Our team</h2>
+  <div class="grid" id="members"></div>
+</section>
+
+<section id="plan">
+  <h2>Plan your wedding</h2>
+  <form class="glass" id="book">
+    <input name="Name" placeholder="Your name" aria-label="Your name" required>
+    <input name="Phone" type="tel" placeholder="Phone number" aria-label="Phone number" required>
+    <input name="Date" type="date" aria-label="Wedding date" required>
+    <input name="Venue" placeholder="Venue / town" aria-label="Venue" required>
+    <select name="Package" aria-label="Package" class="wide">
+      <option>Photo only</option><option>Photo and video</option><option>Photo, video and drone</option><option>Full coverage with LED wall and crane</option>
+    </select>
+    <textarea class="wide" name="Details" rows="3" placeholder="Functions and other details" aria-label="Details"></textarea>
+    <div class="wide"><button class="btn">Send on WhatsApp</button></div>
+  </form>
+</section>
+
+<section id="contact">
+  <div class="glass">
+    <h2>Visit or call us</h2>
+    <p>Opp. Siddarodha Caman, Main Road, Kalloli, Mudalagi, Belagavi</p>
+    <p><a href="tel:+919482693166">94826 93166</a> / <a href="tel:+919482693177">94826 93177</a></p>
+    <p><a href="mailto:patilphotos06@gmail.com">patilphotos06@gmail.com</a></p>
+    <a class="btn" href="https://wa.me/919482693166">Chat on WhatsApp</a>
+  </div>
+</section>
+<footer>Patil Photos Kalloli</footer>
+
+<script>
+// Edit team details here: name, role, about, phone, Instagram ID
+const team = [
+  ['Basavaraj','Videographer','15+ years filming weddings and functions.','9482693166','patil_cmp'],
+  ['Veeranagoud','Photographer','15+ years behind the camera.','9482693166','patil.photos_films'],
+  ['Santosh','Photographer, videographer and editor','9+ years shooting and editing.','9482693166','mr_xpulse_ride'],
+  ['Mahantesh','Photographer and videographer','5+ years covering events.','9482693166','patil.photos_films'],
+  ['Vinay','Videographer and editor','4+ years in video and editing.','9482693166','vinay_5_6_6'],
+  ['Vivek','Ambassador, photographer and videographer','3 years with the camera.','9482693166','vivekanand._.patil']
+];
+document.getElementById('members').innerHTML = team.map(([n,r,a,p,i]) => `
+  <article class="glass member">
+    <img src="https://picsum.photos/seed/${n}/300/300" alt="Demo photo for ${n}">
+    <h3>${n}</h3><p><b>${r}</b><br>${a}</p>
+    <div class="links"><a href="tel:+91${p}">Call</a><a href="https://wa.me/91${p}">WhatsApp</a><a href="https://instagram.com/${i}">Instagram</a></div>
+  </article>`).join('');
+
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  document.querySelector('.tabs .on').classList.remove('on');
+  b.classList.add('on');
+  document.querySelectorAll('.shot').forEach(s => s.hidden = b.dataset.f !== 'all' && s.dataset.c !== b.dataset.f);
+});
+
+document.getElementById('book').onsubmit = e => {
+  e.preventDefault();
+  const text = [...new FormData(e.target)].map(([k,v]) => k + ': ' + v).join('\n');
+  location.href = 'https://wa.me/919482693166?text=' + encodeURIComponent('Wedding enquiry\n' + text);
+};
+</script>
+</body>
+</html>
