@@ -5,11 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patil Photos Kalloli</title>
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@300;400;600&display=swap" rel="stylesheet">
+
 <style>
+
 :root{--ink:#fff8ee;--gold:#ffc14d;--glass:rgba(255,255,255,.1);--line:rgba(255,255,255,.25)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{font:400 17px/1.6 Mukta,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 15%,#a8235a,transparent 40%),radial-gradient(circle at 90% 55%,#d9661f,transparent 38%),radial-gradient(circle at 20% 90%,#1d6f6a,transparent 40%),#24102e;background-attachment:fixed}
+body {
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    font: 400 17px/1.6 Mukta, sans-serif;
+    color: var(--ink);
+
+    background-image:
+        linear-gradient(rgba(100, 20, 70, 0.45),
+            rgba(20, 40, 80, 0.45)
+        ),
+        url('Images/back2.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
 .glass{background:var(--glass);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:22px}
 header{position:sticky;top:10px;z-index:5;margin:10px 4%;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:12px 22px}
 header b{font:22px 'Rozha One',serif}
@@ -53,7 +72,7 @@ footer{text-align:center;padding:30px}
     <p>Photography and films from Kalloli since 2005.</p>
     <a class="btn" href="#plan">Plan your wedding</a>
   </div>
-  <img src="https://picsum.photos/seed/bride/700/900" alt="Demo cover photo">
+  <img src="Images/group.jpg" alt="Demo cover photo">
 </section>
 
 <section id="about">
@@ -119,19 +138,26 @@ footer{text-align:center;padding:30px}
 <script>
 // Edit team details here: name, role, about, phone, Instagram ID
 const team = [
-  ['Basavaraj','Videographer','15+ years filming weddings and functions.','9482693166','patil_cmp'],
-  ['Veeranagoud','Photographer','15+ years behind the camera.','9482693166','patil.photos_films'],
-  ['Santosh','Photographer, videographer and editor','9+ years shooting and editing.','9482693166','mr_xpulse_ride'],
-  ['Mahantesh','Photographer and videographer','5+ years covering events.','9482693166','patil.photos_films'],
-  ['Vinay','Videographer and editor','4+ years in video and editing.','9482693166','vinay_5_6_6'],
-  ['Vivek','Ambassador, photographer and videographer','3 years with the camera.','9482693166','vivekanand._.patil']
+  ['Basavaraj','Videographer','15+ years filming weddings and functions.','9482693177','patil_cmp','images/bmp.jpg'],
+  ['Veeranagoud','Photographer','15+ years behind the camera.','9482693166','patil.photos_films','images/vmp.jpg'],
+  ['Santosh','Photographer, videographer and editor','9+ years shooting and editing.','9591513782','mr_xpulse_ride','images/santu.jpg'],
+  ['Mahantesh','Photographer and videographer','5+ years covering events.','9035914981','patil.photos_films','images/Mahant.jpg'],
+  ['Vinay','Videographer and editor','4+ years in video and editing.','9482693166','vinay_5_6_6','images/Vinay.jpg'],
+  ['Vivek','Ambassador, photographer and videographer','3 years with the camera.','9482693166','vivekanand._.patil','images/vivek.jpg']
 ];
-document.getElementById('members').innerHTML = team.map(([n,r,a,p,i]) => `
+
+document.getElementById('members').innerHTML = team.map(([n,r,a,p,i,img]) => `
   <article class="glass member">
-    <img src="https://picsum.photos/seed/${n}/300/300" alt="Demo photo for ${n}">
-    <h3>${n}</h3><p><b>${r}</b><br>${a}</p>
-    <div class="links"><a href="tel:+91${p}">Call</a><a href="https://wa.me/91${p}">WhatsApp</a><a href="https://instagram.com/${i}">Instagram</a></div>
-  </article>`).join('');
+    <img src="${img}" alt="Photo of ${n}">
+    <h3>${n}</h3>
+    <p><b>${r}</b><br>${a}</p>
+    <div class="links">
+      <a href="tel:+91${p}">Call</a>
+      <a href="https://wa.me/91${p}">WhatsApp</a>
+      <a href="https://instagram.com/${i}">Instagram</a>
+    </div>
+  </article>
+`).join('');
 
 document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
   document.querySelector('.tabs .on').classList.remove('on');
